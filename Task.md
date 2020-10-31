@@ -12,12 +12,13 @@
 * [ ] network-001: Get a client-server process pair running in python
 * [ ] network-002: Determine complexity of port forwarding
 
-# Google API:
-* [ ] google-api-001: Read [Google Place API](https://developers.google.com/places/web-service/overview) docs
-* [ ] google-api-002: Create message format for the host to send to users
+# RESTful:
+* [ ] restful-001: Read [Google Place API](https://developers.google.com/places/web-service/overview) docs
+* [ ] restful-002: Create message format for the host to send to users
 
 # App / Front-end:
 * [ ] app-web-001: Play around with [Beeware](https://beeware.org/)
 
 # Ranking / Votes:
- 
+* [ ] votes-001: 
+* [ ] ranking-001:
