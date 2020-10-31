@@ -6,7 +6,7 @@
   - [Repl.it](https://repl.it/) (program from the web)
   - [JetBrain/PyCharm](https://www.jetbrains.com/pycharm/)
   - [VsCode](https://code.visualstudio.com/)
-  - Say goodbye to your life if you want to use [Vim](https://www.vim.org/) or [Notepad++](https://notepad-plus-plus.org/)
+  - Say goodbye to your life if you want to use [Vim](https://www.vim.org/) (Vim is awesome!) or [Notepad++](https://notepad-plus-plus.org/)
 
 # Network:
 * [ ] network-001: Get a client-server process pair running in python
