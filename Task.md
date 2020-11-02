@@ -1,5 +1,5 @@
 # All:
-* [ ] Get an understanding of Python
+* [ ] Get an understanding of **Python3**
   - [Nomad Coder](https://en.nomadcoders.co/) has a great/fast beginner course to using Python
   - [Codecademy](https://www.codecademy.com/)
 * [ ] Python IDE's
