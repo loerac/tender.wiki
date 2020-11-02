@@ -1,6 +1,15 @@
 # Tender's Architecture Design Document (ADD)
 Tender's ADD to illustrate the functionality of the back-end to front-end usage.
 
+# Table of Contents
+1.) [Host Session](https://github.com/loerac/tender/wiki/ADD#1-host-session)
+
+2.) [Google Place API](https://github.com/loerac/tender/wiki/ADD#2-google-place-api)
+
+3.) [User Interface](https://github.com/loerac/tender/wiki/ADD#3-user-interface)
+
+4.) [Voting / Ranking](https://github.com/loerac/tender/wiki/ADD#4-voting--ranking)
+
 ## 1) Host Session
 ### 1.1) Creating a session
 Each session that is created is done through a criteria;
@@ -21,18 +30,18 @@ Currently, the life span of a session entails of 10 minutes of usage. By the end
 
 ## 2) Google Place API
 ### 2.1) RESTful API
-#### 2.1.1) GET Methods
-##### 2.1.1.1) Google Places
+### 2.1.1) GET Methods
+### 2.1.1.1) Google Places
 Once the user creates a session, call the Google Place API based on the criteria in [Creating a Session](https://github.com/loerac/tender/wiki/Home/_edit#11-creating-a-session).
 
-##### 2.1.1.2) Share/Stored Places Data
+### 2.1.1.2) Share/Stored Places Data
 Once the Google Place data is stored, share the results to others when they connect to the host session.
 
-##### 2.1.1.3) Place Images
+### 2.1.1.3) Place Images
 When a new entry is displayed, return the images of the place.
 
-#### 2.1.2) PATCH Methods
-##### 2.1.2.1) Votes
+### 2.1.2) PATCH Methods
+### 2.1.2.1) Votes
 Each vote from the user will be sent to the stored data.
 
 ### 2.2) Storing Data
@@ -54,7 +63,7 @@ Since some restaurants have multiple establishments in one location, we'll add t
 
 Pictures will also want to be stored, they will be stored in a separate location.
 
-## 3) User Interaction
+## 3) User Interface
 TODO: Insert pictures
 For each place;
 * Display the images of the food
@@ -72,3 +81,5 @@ There is two methods of getting points per establishment;
   - The start time is n seconds
   - For every x seconds the user waits to vote yum, the point value decrease by y
   - When the timer reaches zero (0), the yum vote will no longer be added
+
+
