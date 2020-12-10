@@ -9,7 +9,7 @@
   - Say goodbye to your life if you want to use [Vim](https://www.vim.org/) (Vim is awesome!) or [Notepad++](https://notepad-plus-plus.org/)
 
 # Network:
-* [ ] network-001: Get a client-server process pair running in python
+* [x] network-001: Get a client-server process pair running in python
 * [ ] network-002: Determine complexity of port forwarding
 
 # RESTful:
