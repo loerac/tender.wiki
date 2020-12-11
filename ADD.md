@@ -32,7 +32,7 @@ Currently, the life span of a session entails of 10 minutes of usage. By the end
 ### 2.1) RESTful API
 ### 2.1.1) GET Methods
 ### 2.1.1.1) Google Places
-Once the user creates a session, call the Google Place API based on the criteria in [Creating a Session](https://github.com/loerac/tender/wiki/Home/_edit#11-creating-a-session).
+Once the user creates a session, call the Google Place API based on the criteria in [Creating a Session](https://github.com/loerac/tender/wiki/ADD#11-creating-a-session).
 
 ### 2.1.1.2) Share/Stored Places Data
 Once the Google Place data is stored, share the results to others when they connect to the host session.
