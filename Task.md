@@ -10,7 +10,8 @@
 
 # Network:
 * [x] network-001: Get a client-server process pair running in python
-* [ ] network-002: Determine complexity of port forwarding
+* [x] network-002: Determine complexity of port forwarding
+* [x] network-003: Rewrite Server and Client into Libraries to be leveraged by application
 
 # RESTful:
 * [ ] restful-001: Read [Google Place API](https://developers.google.com/places/web-service/overview) docs
